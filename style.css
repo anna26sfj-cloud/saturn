@@ -1,0 +1,216 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* SMOOTH SCROLL */
+html {
+  scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  color: #e5e7eb;
+  background-color: #0b1120;
+  background-image: url("images/backhero1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  line-height: 1.7;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 80px;
+  background-color: rgba(8, 12, 22, 0.9);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #cbd5e1;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* HERO */
+.hero {
+  height: 85vh;
+  background-image:
+    linear-gradient(rgba(5, 8, 18, 0.6), rgba(5, 8, 18, 0.7)),
+    url("images/brano-K2MsWQc0M0k-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 0 120px;
+  margin-top: 70px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h2 {
+  font-size: 70px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  line-height: 1.1;
+}
+.hero-accent {
+  font-style: italic;
+  color: #a78bfa;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #cbd5e1;
+  max-width: 600px;
+}
+
+/* SECTION */
+.section {
+  padding: 150px 0;
+  background-color: rgba(8, 12, 22, 0.9);
+}
+
+.section:nth-child(even) {
+  background-color: rgba(12, 18, 32, 0.9);
+}
+
+.section h2 {
+  font-size: 50px;
+  margin-bottom: 40px;
+}
+
+.section p {
+  font-size: 22px;
+  color: #cbd5e1;
+  margin-bottom: 22px;
+}
+
+/* TWO COLUMN */
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  padding: 0 120px;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+.two-column img {
+  width: 100%;
+  max-width: 650px;
+  border-radius: 20px;
+  box-shadow: 0 50px 120px rgba(0, 0, 0, 0.7);
+}
+
+/* FACTS */
+
+.facts {
+  text-align: center;
+  padding: 160px 0;
+  background-color: rgba(10, 15, 28, 0.95);
+}
+
+.facts h2 {
+  font-size: 50px;
+  margin-bottom: 90px;
+  letter-spacing: 2px;
+}
+
+.facts-grid {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* FACTS CARDS */
+.fact-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 60px 40px;
+  border-radius: 20px;
+  width: 260px;
+  transition: 0.3s ease;
+}
+
+/* FACTS TALL */
+.fact-card h3 {
+  letter-spacing: 1px;
+  font-size: 50px;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 0 25px rgba(167, 139, 250, 0.4);
+}
+
+/* FACTS UNIT SMALL*/
+.unit {
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+/* FACT TEXT */
+.fact-card p {
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+/* COLOR TEXT */
+.highlight {
+  color: #a78bfa;
+  font-weight: 600;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 35px 0;
+  font-size: 14.5px;
+  background-color: rgba(8, 12, 22, 0.95);
+  color: #64748b;
+}
+
+/* RINGS IMAGES */
+.rings-images {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.rings-images img {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 18px;
+  box-shadow: 0 40px 90px rgba(0, 0, 0, 0.6);
+}
